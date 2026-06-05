@@ -72,13 +72,4 @@
   </div>
 </button>
 
-<div class="mt-4 space-y-2 px-1">
-  {#each card.perks as perk}
-    <div class="flex items-center gap-2 text-xs text-zinc-400">
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke={selected ? '#818cf8' : '#22c55e'} class="size-3.5 shrink-0">
-        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
-      </svg>
-      {perk}
-    </div>
-  {/each}
-</div>
+
